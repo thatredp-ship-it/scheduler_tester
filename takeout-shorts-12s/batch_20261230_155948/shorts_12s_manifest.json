@@ -1,0 +1,32 @@
+﻿[
+    {
+        "slug":  "short01_boba_chaos_12s",
+        "github_raw_url":  "https://raw.githubusercontent.comthatredp-ship-it/scheduler_tester/main/takeout-shorts-12s/batch_20261230_155948/short01_boba_chaos_12s.mp4",
+        "scheduled_at_local":  "2026-12-31T12:30:00",
+        "scheduled_at_utc":  "2026-12-31T12:30:00Z",
+        "title":  "Can one boba pearl clear a whole wall in 12 seconds? #Shorts",
+        "caption":  "Can one boba pearl clear a whole wall in 12 seconds? Comment what food ball we should add next!",
+        "tags":  "#Shorts #indiegame #gamedev #pixelart #retrogame",
+        "hook":  "12 SECONDS OF PURE BOBA CHAOS."
+    },
+    {
+        "slug":  "short02_chicken_frenzy_12s",
+        "github_raw_url":  "https://raw.githubusercontent.comthatredp-ship-it/scheduler_tester/main/takeout-shorts-12s/batch_20261230_155948/short02_chicken_frenzy_12s.mp4",
+        "scheduled_at_local":  "2027-01-01T12:30:00",
+        "scheduled_at_utc":  "2027-01-01T12:30:00Z",
+        "title":  "Crispy chicken + frying pan = instant arcade rush #Shorts",
+        "caption":  "Crispy chicken + frying pan = instant arcade rush in TAKEOUT by Strayleaf Games. Would you play this?",
+        "tags":  "#Shorts #indiegame #gamedev #pixelart #androidgames",
+        "hook":  "DON\u0027T BLINK. WATCH THE COMBO."
+    },
+    {
+        "slug":  "short03_doughnut_speed_12s",
+        "github_raw_url":  "https://raw.githubusercontent.comthatredp-ship-it/scheduler_tester/main/takeout-shorts-12s/batch_20261230_155948/short03_doughnut_speed_12s.mp4",
+        "scheduled_at_local":  "2027-01-02T12:30:00",
+        "scheduled_at_utc":  "2027-01-02T12:30:00Z",
+        "title":  "A pink doughnut on a wooden spoon—pure pixel chaos #Shorts",
+        "caption":  "A pink doughnut on a wooden spoon. Satisfying pixel brick-breaker chaos in 12 seconds!",
+        "tags":  "#Shorts #indiegame #gamedev #pixelart #arcade",
+        "hook":  "WAIT FOR THE 10X RUSH AT 0:08!"
+    }
+]
