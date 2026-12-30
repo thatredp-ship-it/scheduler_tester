@@ -1,0 +1,262 @@
+﻿{
+    "generated_at":  "2026-12-30T15:35:42.7209401+00:00",
+    "timezone":  "Europe/London",
+    "schedule_rule":  "One clip daily at 18:00 local, starting tomorrow",
+    "clips":  [
+                  {
+                      "slug":  "clip01_pink_doughnut",
+                      "github_raw_url":  "https://githubusercontent.com",
+                      "scheduled_at_local":  "2026-12-31T18:00:00",
+                      "scheduled_at_utc":  "2026-12-31T18:00:00Z",
+                      "timezone":  "Europe/London",
+                      "caption":  "A pink doughnut, a wall of bricks, and no time to snack. Would you pick this ball?",
+                      "tags":  [
+                                   "#indiegame",
+                                   "#gamedev",
+                                   "#retrogame",
+                                   "#pixelart",
+                                   "#androidgames"
+                               ],
+                      "hook":  "CAN A PINK DOUGHNUT SURVIVE THIS RUSH?",
+                      "video_file":  "U:\\takeout_promo\\scheduler\\batch_20261230_152939\\clip01_pink_doughnut.mp4",
+                      "platforms":  {
+                                        "youtube_shorts":  {
+                                                               "title":  "CAN A PINK DOUGHNUT SURVIVE THIS RUSH? #ãƒ©ãƒ¼ãƒ¡ãƒ³",
+                                                               "caption":  "A pink doughnut, a wall of bricks, and no time to snack. Would you pick this ball?",
+                                                               "tags":  [
+                                                                            "#indiegame",
+                                                                            "#gamedev",
+                                                                            "#retrogame",
+                                                                            "#pixelart",
+                                                                            "#androidgames",
+                                                                            "#ãƒ©ãƒ¼ãƒ¡ãƒ³"
+                                                                        ]
+                                                           },
+                                        "instagram_reels":  {
+                                                                "caption":  "A pink doughnut, a wall of bricks, and no time to snack. Would you pick this ball? Comment TEST if you want to join the Android beta.",
+                                                                "tags":  [
+                                                                             "#indiegame",
+                                                                             "#gamedev",
+                                                                             "#retrogame",
+                                                                             "#pixelart",
+                                                                             "#androidgames"
+                                                                         ]
+                                                            },
+                                        "tiktok":  {
+                                                       "caption":  "A pink doughnut, a wall of bricks, and no time to snack. Would you pick this ball?",
+                                                       "tags":  [
+                                                                    "#indiegame",
+                                                                    "#gamedev",
+                                                                    "#retrogame",
+                                                                    "#pixelart",
+                                                                    "#androidgames"
+                                                                ]
+                                                   }
+                                    }
+                  },
+                  {
+                      "slug":  "clip02_boba_frypan",
+                      "github_raw_url":  "https://githubusercontent.com",
+                      "scheduled_at_local":  "2027-01-01T18:00:00",
+                      "scheduled_at_utc":  "2027-01-01T18:00:00Z",
+                      "timezone":  "Europe/London",
+                      "caption":  "Boba meets the frying pan in TAKEOUT. Weirdest brick-breaker combo or the best one?",
+                      "tags":  [
+                                   "#indiegame",
+                                   "#gamedev",
+                                   "#retrogame",
+                                   "#pixelart",
+                                   "#androidgames"
+                               ],
+                      "hook":  "BOBA PEARL MEETS THE FRYING PAN!",
+                      "video_file":  "U:\\takeout_promo\\scheduler\\batch_20261230_152939\\clip02_boba_frypan.mp4",
+                      "platforms":  {
+                                        "youtube_shorts":  {
+                                                               "title":  "BOBA PEARL MEETS THE FRYING PAN! #ãƒ©ãƒ¼ãƒ¡ãƒ³",
+                                                               "caption":  "Boba meets the frying pan in TAKEOUT. Weirdest brick-breaker combo or the best one?",
+                                                               "tags":  [
+                                                                            "#indiegame",
+                                                                            "#gamedev",
+                                                                            "#retrogame",
+                                                                            "#pixelart",
+                                                                            "#androidgames",
+                                                                            "#ãƒ©ãƒ¼ãƒ¡ãƒ³"
+                                                                        ]
+                                                           },
+                                        "instagram_reels":  {
+                                                                "caption":  "Boba meets the frying pan in TAKEOUT. Weirdest brick-breaker combo or the best one? Comment TEST if you want to join the Android beta.",
+                                                                "tags":  [
+                                                                             "#indiegame",
+                                                                             "#gamedev",
+                                                                             "#retrogame",
+                                                                             "#pixelart",
+                                                                             "#androidgames"
+                                                                         ]
+                                                            },
+                                        "tiktok":  {
+                                                       "caption":  "Boba meets the frying pan in TAKEOUT. Weirdest brick-breaker combo or the best one?",
+                                                       "tags":  [
+                                                                    "#indiegame",
+                                                                    "#gamedev",
+                                                                    "#retrogame",
+                                                                    "#pixelart",
+                                                                    "#androidgames"
+                                                                ]
+                                                   }
+                                    }
+                  },
+                  {
+                      "slug":  "clip03_chicken_spoon",
+                      "github_raw_url":  "https://githubusercontent.com",
+                      "scheduled_at_local":  "2027-01-02T18:00:00",
+                      "scheduled_at_utc":  "2027-01-02T18:00:00Z",
+                      "timezone":  "Europe/London",
+                      "caption":  "Crispy chicken is bouncing through the ramen shop. What food should become the next ball?",
+                      "tags":  [
+                                   "#indiegame",
+                                   "#gamedev",
+                                   "#retrogame",
+                                   "#pixelart",
+                                   "#androidgames"
+                               ],
+                      "hook":  "CRISPY CHICKEN. RAMEN SHOP. BIG COMBOS.",
+                      "video_file":  "U:\\takeout_promo\\scheduler\\batch_20261230_152939\\clip03_chicken_spoon.mp4",
+                      "platforms":  {
+                                        "youtube_shorts":  {
+                                                               "title":  "CRISPY CHICKEN. RAMEN SHOP. BIG COMBOS. #ãƒ©ãƒ¼ãƒ¡ãƒ³",
+                                                               "caption":  "Crispy chicken is bouncing through the ramen shop. What food should become the next ball?",
+                                                               "tags":  [
+                                                                            "#indiegame",
+                                                                            "#gamedev",
+                                                                            "#retrogame",
+                                                                            "#pixelart",
+                                                                            "#androidgames",
+                                                                            "#ãƒ©ãƒ¼ãƒ¡ãƒ³"
+                                                                        ]
+                                                           },
+                                        "instagram_reels":  {
+                                                                "caption":  "Crispy chicken is bouncing through the ramen shop. What food should become the next ball? Comment TEST if you want to join the Android beta.",
+                                                                "tags":  [
+                                                                             "#indiegame",
+                                                                             "#gamedev",
+                                                                             "#retrogame",
+                                                                             "#pixelart",
+                                                                             "#androidgames"
+                                                                         ]
+                                                            },
+                                        "tiktok":  {
+                                                       "caption":  "Crispy chicken is bouncing through the ramen shop. What food should become the next ball?",
+                                                       "tags":  [
+                                                                    "#indiegame",
+                                                                    "#gamedev",
+                                                                    "#retrogame",
+                                                                    "#pixelart",
+                                                                    "#androidgames"
+                                                                ]
+                                                   }
+                                    }
+                  },
+                  {
+                      "slug":  "clip04_meatball_tray",
+                      "github_raw_url":  "https://githubusercontent.com",
+                      "scheduled_at_local":  "2027-01-03T18:00:00",
+                      "scheduled_at_utc":  "2027-01-03T18:00:00Z",
+                      "timezone":  "Europe/London",
+                      "caption":  "A spicy meatball, a silver tray, and a combo that keeps climbing. Can you beat this run?",
+                      "tags":  [
+                                   "#indiegame",
+                                   "#gamedev",
+                                   "#retrogame",
+                                   "#pixelart",
+                                   "#androidgames"
+                               ],
+                      "hook":  "THIS MEATBALL IS ON A 7X RUSH!",
+                      "video_file":  "U:\\takeout_promo\\scheduler\\batch_20261230_152939\\clip04_meatball_tray.mp4",
+                      "platforms":  {
+                                        "youtube_shorts":  {
+                                                               "title":  "THIS MEATBALL IS ON A 7X RUSH! #ãƒ©ãƒ¼ãƒ¡ãƒ³",
+                                                               "caption":  "A spicy meatball, a silver tray, and a combo that keeps climbing. Can you beat this run?",
+                                                               "tags":  [
+                                                                            "#indiegame",
+                                                                            "#gamedev",
+                                                                            "#retrogame",
+                                                                            "#pixelart",
+                                                                            "#androidgames",
+                                                                            "#ãƒ©ãƒ¼ãƒ¡ãƒ³"
+                                                                        ]
+                                                           },
+                                        "instagram_reels":  {
+                                                                "caption":  "A spicy meatball, a silver tray, and a combo that keeps climbing. Can you beat this run? Comment TEST if you want to join the Android beta.",
+                                                                "tags":  [
+                                                                             "#indiegame",
+                                                                             "#gamedev",
+                                                                             "#retrogame",
+                                                                             "#pixelart",
+                                                                             "#androidgames"
+                                                                         ]
+                                                            },
+                                        "tiktok":  {
+                                                       "caption":  "A spicy meatball, a silver tray, and a combo that keeps climbing. Can you beat this run?",
+                                                       "tags":  [
+                                                                    "#indiegame",
+                                                                    "#gamedev",
+                                                                    "#retrogame",
+                                                                    "#pixelart",
+                                                                    "#androidgames"
+                                                                ]
+                                                   }
+                                    }
+                  },
+                  {
+                      "slug":  "clip05_doughnut_final",
+                      "github_raw_url":  "https://githubusercontent.com",
+                      "scheduled_at_local":  "2027-01-04T18:00:00",
+                      "scheduled_at_utc":  "2027-01-04T18:00:00Z",
+                      "timezone":  "Europe/London",
+                      "caption":  "TAKEOUT is a food-fuelled arcade brick breaker. Which stage should get its own spotlight next?",
+                      "tags":  [
+                                   "#indiegame",
+                                   "#gamedev",
+                                   "#retrogame",
+                                   "#pixelart",
+                                   "#androidgames"
+                               ],
+                      "hook":  "FIVE STAGES. ONE VERY HUNGRY ARCADE.",
+                      "video_file":  "U:\\takeout_promo\\scheduler\\batch_20261230_152939\\clip05_doughnut_final.mp4",
+                      "platforms":  {
+                                        "youtube_shorts":  {
+                                                               "title":  "FIVE STAGES. ONE VERY HUNGRY ARCADE. #ãƒ©ãƒ¼ãƒ¡ãƒ³",
+                                                               "caption":  "TAKEOUT is a food-fuelled arcade brick breaker. Which stage should get its own spotlight next?",
+                                                               "tags":  [
+                                                                            "#indiegame",
+                                                                            "#gamedev",
+                                                                            "#retrogame",
+                                                                            "#pixelart",
+                                                                            "#androidgames",
+                                                                            "#ãƒ©ãƒ¼ãƒ¡ãƒ³"
+                                                                        ]
+                                                           },
+                                        "instagram_reels":  {
+                                                                "caption":  "TAKEOUT is a food-fuelled arcade brick breaker. Which stage should get its own spotlight next? Comment TEST if you want to join the Android beta.",
+                                                                "tags":  [
+                                                                             "#indiegame",
+                                                                             "#gamedev",
+                                                                             "#retrogame",
+                                                                             "#pixelart",
+                                                                             "#androidgames"
+                                                                         ]
+                                                            },
+                                        "tiktok":  {
+                                                       "caption":  "TAKEOUT is a food-fuelled arcade brick breaker. Which stage should get its own spotlight next?",
+                                                       "tags":  [
+                                                                    "#indiegame",
+                                                                    "#gamedev",
+                                                                    "#retrogame",
+                                                                    "#pixelart",
+                                                                    "#androidgames"
+                                                                ]
+                                                   }
+                                    }
+                  }
+              ]
+}
