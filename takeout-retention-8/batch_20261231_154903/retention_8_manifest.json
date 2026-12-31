@@ -1,0 +1,90 @@
+﻿[
+    {
+        "slug":  "chal01_doughnut_7x",
+        "category":  "challenge",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/chal01_doughnut_7x.mp4",
+        "scheduled_at_local":  "2027-01-01T12:30:00",
+        "scheduled_at_utc":  "2027-01-01T12:30:00Z",
+        "title":  "This doughnut isn\u0027t supposed to survive 7X… #Shorts",
+        "caption":  "This pink doughnut isn\u0027t supposed to survive 7X speed. Would you survive this wave?",
+        "tags":  "#Shorts #indiegame #gamedev #pixelart #arcade",
+        "hook":  "THIS DOUGHNUT ISN\u0027T SUPPOSED TO SURVIVE 7X…"
+    },
+    {
+        "slug":  "chal02_frying_pan_save",
+        "category":  "challenge",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/chal02_frying_pan_save.mp4",
+        "scheduled_at_local":  "2027-01-02T12:30:00",
+        "scheduled_at_utc":  "2027-01-02T12:30:00Z",
+        "title":  "Would you trust a frying pan to save this run? #Shorts",
+        "caption":  "Would you trust a frying pan to save this run? Pick your paddle: Frying Pan or Wooden Spoon?",
+        "tags":  "#Shorts #indiegame #gamedev #pixelart #retrogame",
+        "hook":  "WOULD YOU TRUST A FRYING PAN TO SAVE THIS RUN?"
+    },
+    {
+        "slug":  "chal03_night_market_boss",
+        "category":  "challenge",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/chal03_night_market_boss.mp4",
+        "scheduled_at_local":  "2027-01-03T12:30:00",
+        "scheduled_at_utc":  "2027-01-03T12:30:00Z",
+        "title":  "This Night Market stage is getting ridiculous #Shorts",
+        "caption":  "This Night Market stage is getting ridiculous. What food ball should we add next Friday?",
+        "tags":  "#Shorts #indiegame #gamedev #pixelart #androidgames",
+        "hook":  "THIS NIGHT MARKET STAGE IS GETTING RIDICULOUS."
+    },
+    {
+        "slug":  "chal04_food_brick_breaker",
+        "category":  "challenge",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/chal04_food_brick_breaker.mp4",
+        "scheduled_at_local":  "2027-01-04T12:30:00",
+        "scheduled_at_utc":  "2027-01-04T12:30:00Z",
+        "title":  "We turned food into a brick-breaker. Here\u0027s what happened #Shorts",
+        "caption":  "We turned food into a brick-breaker game. Which food would make the best power-up?",
+        "tags":  "#Shorts #indiegame #gamedev #pixelart #indiedev",
+        "hook":  "WE TURNED FOOD INTO A BRICK-BREAKER. WATCH."
+    },
+    {
+        "slug":  "filt01_clean_mode",
+        "category":  "retro_filter",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/filt01_clean_mode.mp4",
+        "scheduled_at_local":  "2027-01-05T12:30:00",
+        "scheduled_at_utc":  "2027-01-05T12:30:00Z",
+        "title":  "Which TAKEOUT filter would you play with? Clean Pixels #Shorts",
+        "caption":  "Filter 1 of 4: Clean Pixel mode. Do you prefer crisp pixels or heavy CRT scanlines?",
+        "tags":  "#Shorts #pixelart #retrogame #indiegame #gamedev",
+        "hook":  "WHICH TAKEOUT FILTER WOULD YOU PLAY WITH? (1/4)"
+    },
+    {
+        "slug":  "filt02_crt_scanlines",
+        "category":  "retro_filter",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/filt02_crt_scanlines.mp4",
+        "scheduled_at_local":  "2027-01-06T12:30:00",
+        "scheduled_at_utc":  "2027-01-06T12:30:00Z",
+        "title":  "Which TAKEOUT filter would you play with? CRT Scanlines #Shorts",
+        "caption":  "Filter 2 of 4: Classic CRT Scanlines. Does CRT make pixel art look better?",
+        "tags":  "#Shorts #pixelart #crt #retrogame #indiegame",
+        "hook":  "WHICH TAKEOUT FILTER WOULD YOU PLAY WITH? (2/4)"
+    },
+    {
+        "slug":  "filt03_arcade_glow",
+        "category":  "retro_filter",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/filt03_arcade_glow.mp4",
+        "scheduled_at_local":  "2027-01-07T12:30:00",
+        "scheduled_at_utc":  "2027-01-07T12:30:00Z",
+        "title":  "Retro arcade filter changes everything in TAKEOUT #Shorts",
+        "caption":  "Filter 3 of 4: Warm Arcade Glow. Would you play TAKEOUT with this filter on?",
+        "tags":  "#Shorts #pixelart #retroarcade #indiegame #gamedev",
+        "hook":  "RETRO ARCADE FILTER CHANGES EVERYTHING."
+    },
+    {
+        "slug":  "filt04_vhs_retro",
+        "category":  "retro_filter",
+        "github_raw_url":  "https://raw.githubusercontent.com/thatredp-ship-it/scheduler_tester/HEAD/takeout-retention-8/batch_20261231_154903/filt04_vhs_retro.mp4",
+        "scheduled_at_local":  "2027-01-08T12:30:00",
+        "scheduled_at_utc":  "2027-01-08T12:30:00Z",
+        "title":  "Playing TAKEOUT with max retro filter on #Shorts",
+        "caption":  "Filter 4 of 4: Max Retro Mode. Which of the 4 filters wins?",
+        "tags":  "#Shorts #pixelart #retrogaming #indiegame #gamedev",
+        "hook":  "PLAYING TAKEOUT WITH MAX RETRO FILTER ON."
+    }
+]
